@@ -32,7 +32,7 @@ It also integrateswith the OpenFoodFacts API to retrieve additional product info
 ### 4.Activate the virtual environment
 `source venv/bin/activate`  
 ### 5.Install dependencies
-`pip freeze > requirements.txt`  
+`pip install -r requirements.txt`  
 ### 6. Running the Application
 #### Start the Flask API
 `python3 app.py`  
